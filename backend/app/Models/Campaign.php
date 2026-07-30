@@ -14,6 +14,7 @@ class Campaign extends Model
     protected $fillable = [
         'name',
         'subject',
+        'design',
         'content',
         'channel',
         'target_type',

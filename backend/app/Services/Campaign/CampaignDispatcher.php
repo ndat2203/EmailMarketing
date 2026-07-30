@@ -63,7 +63,8 @@ class CampaignDispatcher
     }
 
     private function resolveReceiver(Campaign $campaign, Customer $customer): string
-    {
+    {   
+        // ở php 8 thì sử dụng match, phiên bản cũ thì sử dụng switch case
         return match ($campaign->channel) {
             \App\Enums\CampaignChannel::EMAIL => (string) $customer->email,
             \App\Enums\CampaignChannel::SMS   => (string) $customer->phone,

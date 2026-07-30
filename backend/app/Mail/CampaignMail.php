@@ -19,6 +19,7 @@ class CampaignMail extends Mailable
         public readonly CampaignRecipient $recipient,
     ) {}
 
+    // định nghĩa thông tin của email(metadata or header)
     public function envelope(): Envelope
     {
         return new Envelope(
@@ -26,6 +27,7 @@ class CampaignMail extends Mailable
         );
     }
 
+    // định nghĩa nội dung email
     public function content(): Content
     {
         return new Content(

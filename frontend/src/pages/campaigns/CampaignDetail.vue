@@ -118,7 +118,7 @@ function startPolling() {
   pollTimer = setInterval(() => {
     if (!isSending.value) { stopPolling(); return }
     pollProgress()
-  }, 3000)
+  }, 2000)
 }
 function stopPolling() {
   clearInterval(pollTimer)

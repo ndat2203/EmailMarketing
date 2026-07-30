@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import CampaignList from '../pages/campaigns/CampaignList.vue'
 import CampaignCreate from '../pages/campaigns/CampaignCreate.vue'
 import CampaignDetail from '../pages/campaigns/CampaignDetail.vue'
+import EmailCreate from '../pages/emails/EmailCreate.vue'
 
 const routes = [
   {
@@ -25,6 +26,12 @@ const routes = [
     name: 'CampaignDetail',
     component: CampaignDetail,
     meta: { title: 'Chi tiết chiến dịch' }
+  },
+  {
+    path: '/emails/create',
+    name: 'EmailCreate',
+    component: EmailCreate,
+    meta: { title: 'Tạo email mới' }
   }
 ]
 
